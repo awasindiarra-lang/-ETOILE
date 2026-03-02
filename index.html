@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Ma Boutique de Sacs en Crochet</title>
+
+  <!-- Styles pour le design -->
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #fdf6f0; /* fond doux */
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 {
+      color: #d46a6a; /* couleur rose/marron */
+      margin-top: 30px;
+    }
+
+    h2 {
+      color: #555;
+      margin-top: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      color: #333;
+    }
+
+    button {
+      padding: 12px 25px;
+      background-color: #d46a6a;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #b54f4f; /* couleur au survol */
+    }
+
+    .gallery {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .gallery img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 15px;
+      box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05); /* zoom au survol */
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Bienvenue dans ma boutique</h1>
+<p>Je crée des sacs en crochet faits à la main.</p>
+
+<h2>Nos Sacs</h2>
+<div class="gallery">
+  <img src="sac1.jpg" alt="Sac rose">
+  <img src="sac2.jpg" alt="Sac noir">
+  <img src="sac3.jpg" alt="Sac beige">
+</div>
+
+<h2>Commander</h2>
+<a href="https://wa.me/22870633328" target="_blank">
+  <button>Commander sur WhatsApp</button>
+</a>
+
+</body>
+</html>
